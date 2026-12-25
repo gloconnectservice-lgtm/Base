@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Faire un don | Actions de Solidarité (maquette)</title><link rel="stylesheet" href="style.css"></head><body>
+<p class="note" style="margin:0">Maquette de démonstration réalisée par GloConnect Service. Ce n’est pas le site officiel de l’ONG.</p>
+<header><strong>Actions de Solidarité Bénin</strong><a class="btn give" href="don.html">Faites un don</a><button id="m" aria-label="Menu" aria-expanded="false">☰</button><nav id="n"><a href="index.html">Accueil</a><a href="realisations.html">Réalisations</a><a href="actions.html">Nos actions</a><a href="don.html" aria-current="page">Faire un don</a><a href="membre.html">Espace membre</a><a href="contact.html">Contact</a></nav></header>
+<main><div id="google_translate_element"></div>
+<section id="don" class="don"><h2>Faites un don</h2><p>Aidez à construire des salles de classe, des toilettes et des points d’eau.</p>
+<div id="amt"><button class="btn" data-a="5 000 FCFA">5 000 FCFA</button><button class="btn" data-a="10 000 FCFA">10 000 FCFA</button><button class="btn" data-a="25 000 FCFA">25 000 FCFA</button><button class="btn" data-a="un autre montant">Autre</button></div>
+<a class="btn big" id="gl" href="mailto:actionsdesolidarite@yahoo.com?subject=Je%20souhaite%20faire%20un%20don">Contacter l’ONG pour donner</a>
+<small>Aucun paiement n’est effectué sur cette maquette.</small></section>
+<script>document.getElementById("amt").onclick=e=>{const a=e.target.dataset.a;if(!a)return;for(const b of e.currentTarget.children)b.setAttribute("aria-pressed",b===e.target);document.getElementById("gl").href="mailto:actionsdesolidarite@yahoo.com?subject="+encodeURIComponent("Je souhaite faire un don : "+a)}</script>
+
+</main><footer><small>Contenu repris de pages publiques, à vérifier et compléter avec l’ONG. Photos à fournir pour la version finale.</small></footer>
+<script src="menu.js"></script><script src="https://translate.google.com/translate_a/element.js?cb=gtInit"></script></body></html>
