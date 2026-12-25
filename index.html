@@ -32,9 +32,18 @@ h1,h2{font-family:system-ui,sans-serif;font-weight:800;letter-spacing:-.02em}
 li{border-radius:10px;margin-bottom:.5rem;border:1px solid var(--line);border-left:5px solid var(--green)}
 .btn{border-radius:999px}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin-bottom:.6rem}summary{font-weight:700;cursor:pointer;color:var(--green)}
-.in{display:block;width:100%;padding:.8rem;margin-bottom:.6rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}[hidden]{display:none}article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin-bottom:.6rem;white-space:pre-wrap}li.pj{flex-wrap:wrap}li.pj img{width:100%;height:auto;max-height:18rem;object-fit:cover;border-radius:8px}</style></head><body>
+.in{display:block;width:100%;padding:.8rem;margin-bottom:.6rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}[hidden]{display:none}article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin-bottom:.6rem;white-space:pre-wrap}li.pj{flex-wrap:wrap}li.pj img{width:100%;height:auto;max-height:18rem;object-fit:cover;border-radius:8px}
+header{gap:.5rem}header strong{flex:1;line-height:1.2}.give{font-weight:800;white-space:nowrap;padding:.5rem .8rem;margin:0}
+#l{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.7rem}
+#l li.pj{display:flex;flex-direction:column;gap:0;padding:0;margin:0;overflow:hidden;border:0;box-shadow:0 2px 10px #0002}
+#l li.pj img{order:-1;width:100%;height:auto;aspect-ratio:4/3;max-height:none;border-radius:0}
+#l li.pj b,#l li.pj span{padding:.3rem .6rem}#l li.pj span{font-size:.9rem;line-height:1.35}
+.don{background:#008851;color:#fff;border-radius:18px;padding:1.5rem;margin-top:3rem;text-align:center}.don h2{margin-top:0}.don small{color:#fff;margin-top:.5rem}
+.don .btn{background:transparent;border-color:#fff;color:#fff}.don .btn[aria-pressed=true],.don .big{background:#fff;color:#00603a;font-weight:700}
+footer{max-width:none;background:#008851;color:#fff;margin-top:2rem}footer small{color:#fff}
+</style></head><body>
 <p class="note" style="margin:0">Maquette de démonstration réalisée par GloConnect Service. Ce n’est pas le site officiel de l’ONG.</p>
-<header><strong>Actions de Solidarité Bénin</strong><button id="m" aria-label="Menu" aria-expanded="false">☰</button><nav id="n"><a href="#ecoles">Écoles</a><a href="#actions">Actions</a><a href="#contact">Contact</a><a href="#membre">Espace membre</a></nav></header>
+<header><strong>Actions de Solidarité Bénin</strong><a class="btn give" href="#don">Faites un don</a><button id="m" aria-label="Menu" aria-expanded="false">☰</button><nav id="n"><a href="#ecoles">Écoles</a><a href="#actions">Actions</a><a href="#don">Faire un don</a><a href="#contact">Contact</a><a href="#membre">Espace membre</a></nav></header>
 <main><div id="google_translate_element"></div>
 <section class="hero"><h1>Des écoles construites avec les villages</h1>
 <p>Ensemble pour mieux agir : l’ONG fait avancer l’éducation dans les zones rurales du Bénin, avec la participation active des populations, et avec ses partenaires allemands.</p>
@@ -57,6 +66,11 @@ details{background:var(--card);border:1px solid var(--line);border-radius:12px;p
 <div id="login"><input class="in" id="em" type="email" placeholder="E-mail" autocomplete="username"><input class="in" id="pw" type="password" placeholder="Mot de passe" autocomplete="current-password"><button class="btn" id="go">Se connecter</button></div>
 <div id="dash" hidden><p id="who"></p><input class="in" id="ti" maxlength="150" placeholder="Titre"><textarea class="in" id="tx" rows="5" maxlength="5000" placeholder="Votre information"></textarea><button class="btn" id="pub">Publier</button><button class="btn alt" id="out">Se déconnecter</button></div>
 <p id="msg" role="status"></p>
+<section id="don" class="don"><h2>Faites un don</h2><p>Aidez à construire des salles de classe, des toilettes et des points d’eau.</p>
+<div id="amt"><button class="btn" data-a="5 000 FCFA">5 000 FCFA</button><button class="btn" data-a="10 000 FCFA">10 000 FCFA</button><button class="btn" data-a="25 000 FCFA">25 000 FCFA</button><button class="btn" data-a="un autre montant">Autre</button></div>
+<a class="btn big" id="gl" href="mailto:actionsdesolidarite@yahoo.com?subject=Je%20souhaite%20faire%20un%20don">Contacter l’ONG pour donner</a>
+<small>Aucun paiement n’est effectué sur cette maquette.</small></section>
+<script>document.getElementById("amt").onclick=e=>{const a=e.target.dataset.a;if(!a)return;for(const b of e.currentTarget.children)b.setAttribute("aria-pressed",b===e.target);document.getElementById("gl").href="mailto:actionsdesolidarite@yahoo.com?subject="+encodeURIComponent("Je souhaite faire un don : "+a)}</script>
 <h2 id="contact">Nous contacter</h2>
 <div class="grid">
 <div><h3>Astrid Toda, directrice</h3>BP 718 Abomey-Calavi<br><a href="tel:+2290196744460">+229 01 96 74 44 60</a></div>
